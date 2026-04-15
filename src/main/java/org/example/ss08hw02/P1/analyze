@@ -1,0 +1,3 @@
+Nguyên nhân hệ thống vẫn quăng lỗi 400 Bad Request:
+- Trong controller hiện tại khai báo tham số dto với @Valid nhưng không kèm theo BindingResult ngay sau đó
+nên đoạn code "if (bindingResult.hasErrors())..." thực tế sẽ không bao giờ được gọi
